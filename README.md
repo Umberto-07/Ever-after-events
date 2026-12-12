@@ -65,3 +65,16 @@ Open the project folder and launch `index.html` in your browser.
 - Interactive image gallery.
 - Keyboard navigation within the gallery.
 - Contact form validation.
+
+**Note:** The contact form currently provides front-end interactions only. No backend email service is connected.
+
+---
+
+## Project Information
+
+**Project:** Ever After Events  
+**Category:** Front-end Web Development  
+**Technologies:** HTML, CSS, JavaScript  
+**Status:** Completed front-end project
+
+*Designing moments. Creating memories.*
